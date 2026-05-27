@@ -10,7 +10,7 @@ const serverless = require('serverless-http');
 const adminAuth = require('../middlewares/adminAuth');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3001;
 
 const MONGO_URI = process.env.MONGO_URI;
 const ADMIN_USERNAME = process.env.ADMIN_USERNAME;
